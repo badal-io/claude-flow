@@ -7,7 +7,7 @@
     "typecheck": "echo 'No TypeScript' || true"
   },
   "devDependencies": {
-    "jest": "^29.0.0",
+    "jest": "^30.4.2",
     "eslint": "^8.0.0",
     "supertest": "^6.0.0"
   },
